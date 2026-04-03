@@ -5,7 +5,7 @@ import { verifyToken } from '@/lib/auth';
 const PROTECTED_ROUTES = ['/dashboard', '/orders', '/wallet', '/admin'];
 const AUTH_ROUTES = ['/auth'];
 
-export function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const token = request.cookies.get('sublike_auth_token')?.value;
 
@@ -21,7 +21,7 @@ export function middleware(request: NextRequest) {
   }
 
   if (isProtectedRoute && token) {
-    const decoded = verifyToken(token);
+    const decoded = await verifyToken(token);
     if (!decoded) {
       // Invalidate token cookie
       const response = NextResponse.redirect(new URL('/auth', request.url));
