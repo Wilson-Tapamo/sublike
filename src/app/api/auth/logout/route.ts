@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 
 export async function POST() {
   try {
-    cookies().delete('sublike_auth_token');
+    (await cookies()).delete('sublike_auth_token');
 
     return NextResponse.json(
       { message: 'Déconnexion réussie' },

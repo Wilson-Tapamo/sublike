@@ -41,7 +41,7 @@ export async function POST(req: Request) {
     });
 
     // Set cookie
-    cookies().set('sublike_auth_token', token, {
+    (await cookies()).set('sublike_auth_token', token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
