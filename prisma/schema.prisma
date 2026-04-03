@@ -1,0 +1,81 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  password      String
+  balance       Float     @default(0.0) // Balance in FCFA
+  role          Role      @default(USER)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  orders        Order[]
+  transactions  Transaction[]
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Service {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  category    String
+  price       Float    // Price per 1000 units in FCFA
+  minQuantity Int      @default(100)
+  maxQuantity Int      @default(100000)
+  active      Boolean  @default(true)
+  orders      Order[]
+}
+
+model Order {
+  id          String      @id @default(cuid())
+  userId      String
+  user        User        @relation(fields: [userId], references: [id])
+  serviceId   String
+  service     Service     @relation(fields: [serviceId], references: [id])
+  link        String
+  quantity    Int
+  totalPrice  Float       // Calculated price in FCFA
+  status      OrderStatus @default(PENDING)
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+}
+
+enum OrderStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  CANCELLED
+  PARTIAL
+  REFUNDED
+}
+
+model Transaction {
+  id          String          @id @default(cuid())
+  userId      String
+  user        User            @relation(fields: [userId], references: [id])
+  amount      Float           // Amount in FCFA
+  type        TransactionType
+  status      String          @default("SUCCESS")
+  description String?
+  createdAt   DateTime        @default(now())
+}
+
+enum TransactionType {
+  DEPOSIT
+  SPEND
+  REFUND
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services - SMM Panel Elite</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#141f38",
+                        "on-primary": "#340090",
+                        "on-tertiary-fixed-variant": "#70103b",
+                        "surface-container": "#0f1930",
+                        "on-primary-fixed": "#000000",
+                        "primary-dim": "#7e51ff",
+                        "on-tertiary-container": "#59002b",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "on-error-container": "#ffb2b9",
+                        "secondary": "#00e3fd",
+                        "secondary-dim": "#00d4ec",
+                        "surface": "#060e20",
+                        "surface-variant": "#192540",
+                        "inverse-on-surface": "#4d556b",
+                        "on-primary-container": "#280072",
+                        "tertiary": "#ff97b8",
+                        "on-secondary-container": "#e8fbff",
+                        "on-secondary-fixed-variant": "#005964",
+                        "surface-container-lowest": "#000000",
+                        "on-background": "#dee5ff",
+                        "secondary-fixed": "#26e6ff",
+                        "on-tertiary-fixed": "#380019",
+                        "on-surface": "#dee5ff",
+                        "error-container": "#a70138",
+                        "tertiary-fixed": "#ff8db2",
+                        "error-dim": "#d73357",
+                        "primary-fixed": "#a98fff",
+                        "tertiary-fixed-dim": "#f57ca5",
+                        "surface-bright": "#1f2b49",
+                        "surface-tint": "#b6a0ff",
+                        "tertiary-container": "#fc81ab",
+                        "surface-container-highest": "#192540",
+                        "surface-dim": "#060e20",
+                        "on-error": "#490013",
+                        "outline": "#6d758c",
+                        "tertiary-dim": "#ef77a0",
+                        "background": "#060e20",
+                        "outline-variant": "#40485d",
+                        "on-secondary": "#004d57",
+                        "primary": "#b6a0ff",
+                        "primary-container": "#a98fff",
+                        "on-primary-fixed-variant": "#32008a",
+                        "inverse-primary": "#6834eb",
+                        "secondary-container": "#006875",
+                        "on-secondary-fixed": "#003a42",
+                        "primary-fixed-dim": "#9c7eff",
+                        "surface-container-low": "#091328",
+                        "error": "#ff6e84",
+                        "on-tertiary": "#6a0936",
+                        "inverse-surface": "#faf8ff",
+                        "on-surface-variant": "#a3aac4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 flex flex-col p-4 bg-[#091328]/80 backdrop-blur-xl z-50 rounded-xl m-4 h-[calc(100vh-2rem)] shadow-xl hidden md:flex">
+<div class="flex items-center gap-3 px-2 py-4">
+<div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<div>
+<div class="text-lg font-black text-[#dee5ff] leading-none">Architecte Digital</div>
+<div class="text-[10px] uppercase tracking-[0.2em] text-primary mt-1">SMM Panel Elite</div>
+</div>
+</div>
+<nav class="mt-8 flex-1 space-y-2">
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Accueil</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Commandes</span>
+</a>
+<!-- Active State for Services -->
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff] bg-gradient-to-r from-[#b6a0ff]/10 to-transparent border-l-4 border-[#b6a0ff] transition-all duration-300 rounded-r-lg" href="#">
+<span class="material-symbols-outlined text-primary" data-icon="list_alt">list_alt</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Services</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Wallet</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="api">api</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">API</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Support</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/10 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-[#dee5ff]/50 hover:text-[#dee5ff] hover:bg-[#141f38] transition-all duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Administration</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-error/70 hover:text-error hover:bg-[#141f38] transition-all duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-['Manrope'] text-sm font-medium tracking-wide">Déconnexion</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="md:ml-72 min-h-screen pb-12">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 flex justify-between items-center px-6 py-3 bg-[#091328]/80 backdrop-blur-xl rounded-xl m-4 shadow-2xl shadow-[#000000]/20 font-['Manrope'] text-sm tracking-wide">
+<div class="flex items-center gap-6">
+<div class="relative group">
+<span class="absolute inset-y-0 left-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">search</span>
+</span>
+<input class="bg-surface-variant/50 border-none rounded-lg pl-10 pr-4 py-2 w-64 focus:ring-1 focus:ring-primary/30 text-on-surface placeholder-on-surface-variant/50 transition-all" placeholder="Rechercher un service..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-lg text-[#dee5ff]/70 hover:bg-[#1f2b49] transition-colors duration-300 scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-lg text-[#dee5ff]/70 hover:bg-[#1f2b49] transition-colors duration-300 scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/20 mx-2"></div>
+<div class="flex items-center gap-3 pl-2">
+<div class="text-right hidden sm:block">
+<p class="text-xs font-bold text-on-surface">Jean Dupont</p>
+<p class="text-[10px] text-primary font-bold">1.250.000 FCFA</p>
+</div>
+<img alt="Profil" class="w-10 h-10 rounded-lg object-cover ring-2 ring-primary/20" data-alt="portrait of a confident man with a slight smile in a professional setting with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpgeEBnFJqd76SK51iftJgGdo6dnqxdgwACi7WHO4kb1VhGJLfOnMC5FnW4A1UBmr8piZZHYvbNIynn6mKAfqpj4rLeMQyaP7lxua_-zD-9Qo1DlHYBw24GwBoUh_oD6IO3XvYYCgXu7LXQlxYju8iG28lDjfKo2K9Ir9Azw0h9tCVXrAWPG4m0SgVj3DvID4lW9HlYyrwb7UTjlHIQ7Jfr0U27yQuzY1UoXK-FgSadgXHTP-5SyzVr2ctvmpdg3DJeZoNCa19PQ"/>
+</div>
+</div>
+</header>
+<div class="px-8 mt-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">
+<div>
+<h2 class="text-3xl font-extrabold tracking-tighter text-on-surface mb-2">Catalogue des Services</h2>
+<p class="text-on-surface-variant font-medium">Parcourez nos solutions de croissance digitale premium.</p>
+</div>
+<div class="flex gap-3">
+<div class="bg-surface-container-high p-1 rounded-xl flex gap-1">
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary-fixed text-xs font-bold shadow-lg shadow-primary/20 transition-all">Tous</button>
+<button class="px-4 py-2 rounded-lg hover:bg-surface-bright text-on-surface-variant text-xs font-bold transition-all">Instagram</button>
+<button class="px-4 py-2 rounded-lg hover:bg-surface-bright text-on-surface-variant text-xs font-bold transition-all">TikTok</button>
+<button class="px-4 py-2 rounded-lg hover:bg-surface-bright text-on-surface-variant text-xs font-bold transition-all">YouTube</button>
+<button class="px-4 py-2 rounded-lg hover:bg-surface-bright text-on-surface-variant text-xs font-bold transition-all">Facebook</button>
+</div>
+</div>
+</div>
+<!-- Services Grid (Bento Style & Table Hybrid) -->
+<div class="space-y-6">
+<!-- Category Section: Instagram -->
+<div class="relative">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#E1306C] to-[#833AB4] flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xl">camera</span>
+</div>
+<h3 class="text-xl font-bold tracking-tight">Instagram — Premium Growth</h3>
+<div class="flex-1 h-[1px] bg-gradient-to-r from-outline-variant/30 to-transparent"></div>
+</div>
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-2xl">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/50 text-on-surface-variant uppercase text-[10px] tracking-widest font-bold">
+<th class="px-6 py-5 w-16">ID</th>
+<th class="px-6 py-5">Service</th>
+<th class="px-6 py-5">Prix / 1000</th>
+<th class="px-6 py-5">Min / Max</th>
+<th class="px-6 py-5">Délai Est.</th>
+<th class="px-6 py-5 text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/5">
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-6 font-mono text-xs text-primary/70">#2481</td>
+<td class="px-6 py-6">
+<div class="flex flex-col">
+<span class="font-bold text-on-surface text-sm">Abonnés Instagram [Réels &amp; Actifs] — Garantie 30 Jours</span>
+<span class="text-[11px] text-on-surface-variant mt-1 leading-relaxed max-w-md">Vitesse élevée, profils avec photos et posts. Remplissage automatique inclus.</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary text-sm tracking-tight">2.500 FCFA</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">100 / 50.000</td>
+<td class="px-6 py-6">
+<span class="px-2 py-1 bg-secondary/10 text-secondary text-[10px] font-bold rounded-md">15 MIN</span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-4 py-2 rounded-lg text-xs font-bold hover:shadow-lg hover:shadow-primary/30 transition-all">Commander</button>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-6 font-mono text-xs text-primary/70">#2495</td>
+<td class="px-6 py-6">
+<div class="flex flex-col">
+<span class="font-bold text-on-surface text-sm">Likes Instagram — High Quality [Instant]</span>
+<span class="text-[11px] text-on-surface-variant mt-1 leading-relaxed max-w-md">Idéal pour le boost de visibilité algorithmique. Aucun drop.</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary text-sm tracking-tight">450 FCFA</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">50 / 100.000</td>
+<td class="px-6 py-6">
+<span class="px-2 py-1 bg-secondary/10 text-secondary text-[10px] font-bold rounded-md">2 MIN</span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-4 py-2 rounded-lg text-xs font-bold hover:shadow-lg hover:shadow-primary/30 transition-all">Commander</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Category Section: TikTok -->
+<div class="relative mt-12">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#000000] via-[#25F4EE] to-[#FE2C55] flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xl">music_note</span>
+</div>
+<h3 class="text-xl font-bold tracking-tight">TikTok — Viral Acceleration</h3>
+<div class="flex-1 h-[1px] bg-gradient-to-r from-outline-variant/30 to-transparent"></div>
+</div>
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-2xl">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/50 text-on-surface-variant uppercase text-[10px] tracking-widest font-bold">
+<th class="px-6 py-5 w-16">ID</th>
+<th class="px-6 py-5">Service</th>
+<th class="px-6 py-5">Prix / 1000</th>
+<th class="px-6 py-5">Min / Max</th>
+<th class="px-6 py-5">Délai Est.</th>
+<th class="px-6 py-5 text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/5">
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-6 font-mono text-xs text-primary/70">#9012</td>
+<td class="px-6 py-6">
+<div class="flex flex-col">
+<span class="font-bold text-on-surface text-sm">Vues TikTok [Boost For You Page]</span>
+<span class="text-[11px] text-on-surface-variant mt-1 leading-relaxed max-w-md">Stabilité maximale. Provient de comptes internationaux.</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary text-sm tracking-tight">120 FCFA</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">1.000 / 10M</td>
+<td class="px-6 py-6">
+<span class="px-2 py-1 bg-secondary/10 text-secondary text-[10px] font-bold rounded-md">INSTANT</span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-4 py-2 rounded-lg text-xs font-bold hover:shadow-lg hover:shadow-primary/30 transition-all">Commander</button>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-6 font-mono text-xs text-primary/70">#9033</td>
+<td class="px-6 py-6">
+<div class="flex flex-col">
+<span class="font-bold text-on-surface text-sm">Partages TikTok — Viralité Organique</span>
+<span class="text-[11px] text-on-surface-variant mt-1 leading-relaxed max-w-md">Augmente le score de partage pour l'algorithme.</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary text-sm tracking-tight">850 FCFA</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">100 / 500.000</td>
+<td class="px-6 py-6">
+<span class="px-2 py-1 bg-secondary/10 text-secondary text-[10px] font-bold rounded-md">1 H</span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-4 py-2 rounded-lg text-xs font-bold hover:shadow-lg hover:shadow-primary/30 transition-all">Commander</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Empty State / Load More -->
+<div class="mt-12 flex flex-col items-center justify-center p-12 bg-surface-container-low border-2 border-dashed border-outline-variant/10 rounded-3xl">
+<div class="w-16 h-16 rounded-full bg-surface-variant flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-outline text-3xl">more_horiz</span>
+</div>
+<h4 class="text-on-surface font-bold">Besoin d'un service sur mesure ?</h4>
+<p class="text-on-surface-variant text-sm mt-1 mb-6 text-center max-w-xs">Nos ingénieurs peuvent configurer des API spécifiques pour vos besoins de volume élevé.</p>
+<button class="px-8 py-3 bg-surface-container-high hover:bg-surface-bright text-primary font-bold text-sm rounded-xl transition-all">Contacter le Support Elite</button>
+</div>
+</div>
+</main>
+<!-- Mobile Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-[#091328]/95 backdrop-blur-xl border-t border-outline-variant/10 flex justify-around items-center px-4 py-3 z-50">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-bold">Commandes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">list_alt</span>
+<span class="text-[10px] font-bold">Services</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="text-[10px] font-bold">Wallet</span>
+</a>
+</nav>
+<!-- Floating Action Button (FAB) -->
+<button class="fixed right-6 bottom-24 md:bottom-8 w-14 h-14 bg-gradient-to-br from-primary to-primary-container rounded-full shadow-2xl shadow-primary/40 flex items-center justify-center text-on-primary-fixed transform hover:scale-110 active:scale-95 transition-all z-40 group">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">add</span>
+<span class="absolute right-full mr-4 px-3 py-1 bg-surface-container-high text-primary text-[10px] font-bold rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">Nouvelle Commande</span>
+</button>
+</body></html>

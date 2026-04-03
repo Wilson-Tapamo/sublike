@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Architecte Digital | Authentification</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#141f38",
+                    "on-primary": "#340090",
+                    "on-tertiary-fixed-variant": "#70103b",
+                    "surface-container": "#0f1930",
+                    "on-primary-fixed": "#000000",
+                    "primary-dim": "#7e51ff",
+                    "on-tertiary-container": "#59002b",
+                    "secondary-fixed-dim": "#00d7f0",
+                    "on-error-container": "#ffb2b9",
+                    "secondary": "#00e3fd",
+                    "secondary-dim": "#00d4ec",
+                    "surface": "#060e20",
+                    "surface-variant": "#192540",
+                    "inverse-on-surface": "#4d556b",
+                    "on-primary-container": "#280072",
+                    "tertiary": "#ff97b8",
+                    "on-secondary-container": "#e8fbff",
+                    "on-secondary-fixed-variant": "#005964",
+                    "surface-container-lowest": "#000000",
+                    "on-background": "#dee5ff",
+                    "secondary-fixed": "#26e6ff",
+                    "on-tertiary-fixed": "#380019",
+                    "on-surface": "#dee5ff",
+                    "error-container": "#a70138",
+                    "tertiary-fixed": "#ff8db2",
+                    "error-dim": "#d73357",
+                    "primary-fixed": "#a98fff",
+                    "tertiary-fixed-dim": "#f57ca5",
+                    "surface-bright": "#1f2b49",
+                    "surface-tint": "#b6a0ff",
+                    "tertiary-container": "#fc81ab",
+                    "surface-container-highest": "#192540",
+                    "surface-dim": "#060e20",
+                    "on-error": "#490013",
+                    "outline": "#6d758c",
+                    "tertiary-dim": "#ef77a0",
+                    "background": "#060e20",
+                    "outline-variant": "#40485d",
+                    "on-secondary": "#004d57",
+                    "primary": "#b6a0ff",
+                    "primary-container": "#a98fff",
+                    "on-primary-fixed-variant": "#32008a",
+                    "inverse-primary": "#6834eb",
+                    "secondary-container": "#006875",
+                    "on-secondary-fixed": "#003a42",
+                    "primary-fixed-dim": "#9c7eff",
+                    "surface-container-low": "#091328",
+                    "error": "#ff6e84",
+                    "on-tertiary": "#6a0936",
+                    "inverse-surface": "#faf8ff",
+                    "on-surface-variant": "#a3aac4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(9, 19, 40, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(182, 160, 255, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex items-center justify-center p-4 sm:p-8">
+<!-- Supressed Nav Shell for Transactional Context (As per Rules) -->
+<div class="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-0 overflow-hidden rounded-3xl shadow-2xl shadow-black/50 border border-outline-variant/10">
+<!-- Left Side: Aesthetic Editorial Content (The Electric Nocturne) -->
+<div class="hidden lg:flex lg:col-span-7 relative flex-col justify-between p-12 overflow-hidden bg-surface-container">
+<!-- Background Visual with Texture -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="abstract digital waves in deep purple and cyan colors with cinematic lighting and futuristic high-end editorial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv5TML7gvxUTnuGhHl5xjnU7VGUIL-5xXkO3GdvEleLEdfMGD-WaMa4JpLKiJIMsv2J9eTUuM4s23s2dUA9yBJVkBsT2OEg5Y8WXF2YGXU1FF1yExL1cUJBC-83yOLcmCmX0OhdF0ulan8kQgxOqBlErknpIyFbg8djdAQvidOtlf-pcKB09cP9aTUex2LhC1mn4yG9VzEdyGd-6ELM-6Q3lodvRIzUKI_Hx7gKkO5SOwDeDdgqKZd9W_VvPQFMvD78Rl8aRWUlw"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-surface/60 to-transparent"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-surface font-bold">architecture</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tighter text-on-background">Architecte Digital</span>
+</div>
+</div>
+<div class="relative z-10 max-w-md">
+<p class="text-secondary text-sm font-bold tracking-[0.2em] mb-4 uppercase">SMM PANEL ELITE</p>
+<h1 class="text-5xl font-extrabold leading-tight tracking-tight mb-6">L'architecture de votre <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">influence</span> commence ici.</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">Gérez vos campagnes avec la précision d'un cockpit de luxe. Performance, rapidité et exclusivité pour votre croissance digitale.</p>
+</div>
+<div class="relative z-10 flex gap-8">
+<div>
+<p class="text-primary text-2xl font-bold">500k+</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Commandes</p>
+</div>
+<div class="w-px h-10 bg-outline-variant/30"></div>
+<div>
+<p class="text-secondary text-2xl font-bold">99.9%</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Uptime API</p>
+</div>
+</div>
+</div>
+<!-- Right Side: Authentication Form -->
+<div class="lg:col-span-5 bg-surface-container-low p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
+<div class="mb-10 lg:hidden text-center">
+<div class="inline-flex items-center gap-2 mb-4">
+<div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-surface text-sm font-bold">architecture</span>
+</div>
+<span class="text-xl font-bold tracking-tighter">Architecte Digital</span>
+</div>
+</div>
+<div class="space-y-1">
+<h2 class="text-3xl font-extrabold tracking-tight">Bienvenue</h2>
+<p class="text-on-surface-variant text-sm">Accédez à votre tableau de bord haute performance.</p>
+</div>
+<!-- Tab Switcher -->
+<div class="flex p-1 bg-surface-container-highest rounded-xl mt-8 mb-8">
+<button class="flex-1 py-2 text-sm font-semibold rounded-lg bg-primary text-on-primary-fixed shadow-lg transition-all duration-300">Connexion</button>
+<button class="flex-1 py-2 text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all duration-300">Inscription</button>
+</div>
+<!-- Login Form Content -->
+<form class="space-y-6">
+<!-- User Input (Conditional for Register, here logic shows simple fields) -->
+<div class="space-y-2 group">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1" for="username">Nom d'utilisateur</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-lg">person</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl text-on-surface placeholder:text-outline focus:ring-1 focus:ring-primary/40 transition-all duration-300" id="username" name="username" placeholder="architecte_pro" type="text"/>
+</div>
+</div>
+<div class="space-y-2 group">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1" for="email">Adresse Email</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-lg">alternate_email</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl text-on-surface placeholder:text-outline focus:ring-1 focus:ring-primary/40 transition-all duration-300" id="email" name="email" placeholder="contact@elite.fr" type="email"/>
+</div>
+</div>
+<div class="space-y-2 group">
+<div class="flex justify-between items-center px-1">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest" for="password">Mot de passe</label>
+<a class="text-[10px] font-bold text-primary uppercase tracking-widest hover:underline" href="#">Oublié ?</a>
+</div>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl text-on-surface placeholder:text-outline focus:ring-1 focus:ring-primary/40 transition-all duration-300" id="password" name="password" placeholder="••••••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center gap-3 py-2">
+<input class="w-5 h-5 rounded border-none bg-surface-container-highest text-primary focus:ring-0 focus:ring-offset-0" id="remember" type="checkbox"/>
+<label class="text-sm text-on-surface-variant select-none" for="remember">Rester connecté</label>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-fixed rounded-xl text-on-primary-fixed font-bold text-lg shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2" type="submit">
+<span>Se connecter</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+<div class="mt-10 flex items-center gap-4">
+<div class="h-px flex-1 bg-outline-variant/20"></div>
+<span class="text-xs font-bold text-outline uppercase tracking-tighter">Ou continuer avec</span>
+<div class="h-px flex-1 bg-outline-variant/20"></div>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 rounded-xl bg-surface-container-highest hover:bg-surface-bright transition-colors duration-300">
+<img class="w-5 h-5 grayscale opacity-70 group-hover:grayscale-0" data-alt="google icon logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoJ98O50du0PZx1xeN9o6vqDVFTcu-MyH3Y1MA9VLWBtx2m1dARk4-_krz6vO3fWG9q-XFC-bPU_zadTpc-CZoZeHI6THqCqRuVegE5xNx8D9XgWGMb8CyZvajT4HAG7fEUndnl4FkmYgfhMdKt5nYIOID9OvGRFExh_44Fra96ju61-70hxU0VQMy49Et2TUvS2auxmeLlg4DDhtbFZFxQlEpqK0ArUZ1_tRPfwnRcSodNxOp_6ST4Dues-GrsDZS9omBn3JCWg"/>
+<span class="text-sm font-semibold">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 rounded-xl bg-surface-container-highest hover:bg-surface-bright transition-colors duration-300">
+<span class="material-symbols-outlined text-xl text-outline">terminal</span>
+<span class="text-sm font-semibold">API Key</span>
+</button>
+</div>
+<p class="mt-12 text-center text-sm text-on-surface-variant">
+                En vous connectant, vous acceptez nos 
+                <a class="text-on-surface underline hover:text-primary transition-colors" href="#">Conditions Générales</a>.
+            </p>
+</div>
+</div>
+<!-- Background Decoration -->
+<div class="fixed top-0 right-0 -z-10 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-96 h-96 bg-secondary/10 rounded-full blur-[120px] pointer-events-none"></div>
+</body></html>

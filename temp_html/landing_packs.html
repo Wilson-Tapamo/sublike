@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Architecte Digital | SMM Panel Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#141f38",
+                    "on-primary": "#340090",
+                    "on-tertiary-fixed-variant": "#70103b",
+                    "surface-container": "#0f1930",
+                    "on-primary-fixed": "#000000",
+                    "primary-dim": "#7e51ff",
+                    "on-tertiary-container": "#59002b",
+                    "secondary-fixed-dim": "#00d7f0",
+                    "on-error-container": "#ffb2b9",
+                    "secondary": "#00e3fd",
+                    "secondary-dim": "#00d4ec",
+                    "surface": "#060e20",
+                    "surface-variant": "#192540",
+                    "inverse-on-surface": "#4d556b",
+                    "on-primary-container": "#280072",
+                    "tertiary": "#ff97b8",
+                    "on-secondary-container": "#e8fbff",
+                    "on-secondary-fixed-variant": "#005964",
+                    "surface-container-lowest": "#000000",
+                    "on-background": "#dee5ff",
+                    "secondary-fixed": "#26e6ff",
+                    "on-tertiary-fixed": "#380019",
+                    "on-surface": "#dee5ff",
+                    "error-container": "#a70138",
+                    "tertiary-fixed": "#ff8db2",
+                    "tertiary-fixed-dim": "#f57ca5",
+                    "surface-bright": "#1f2b49",
+                    "surface-tint": "#b6a0ff",
+                    "tertiary-container": "#fc81ab",
+                    "surface-container-highest": "#192540",
+                    "surface-dim": "#060e20",
+                    "on-error": "#490013",
+                    "outline": "#6d758c",
+                    "tertiary-dim": "#ef77a0",
+                    "background": "#060e20",
+                    "outline-variant": "#40485d",
+                    "on-secondary": "#004d57",
+                    "primary": "#b6a0ff",
+                    "primary-container": "#a98fff",
+                    "on-primary-fixed-variant": "#32008a",
+                    "inverse-primary": "#6834eb",
+                    "secondary-container": "#006875",
+                    "on-secondary-fixed": "#003a42",
+                    "primary-fixed-dim": "#9c7eff",
+                    "surface-container-low": "#091328",
+                    "error": "#ff6e84",
+                    "on-tertiary": "#6a0936",
+                    "inverse-surface": "#faf8ff",
+                    "on-surface-variant": "#a3aac4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(16px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, #141f38 0%, #060e20 100%);
+        }
+        .premium-border {
+            position: relative;
+        }
+        .premium-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, #b6a0ff, transparent, #00e3fd, transparent);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Shell -->
+<header class="sticky top-0 z-50 flex justify-between items-center px-6 py-3 bg-[#091328]/80 backdrop-blur-xl rounded-xl m-4 shadow-2xl shadow-[#000000]/20 font-['Manrope'] text-sm tracking-wide">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold text-[#dee5ff] tracking-tighter">Architecte Digital</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#b6a0ff] font-bold" href="#">Accueil</a>
+<a class="text-[#dee5ff]/70 hover:bg-[#1f2b49] transition-colors duration-300 px-3 py-1 rounded-lg" href="#services">Services</a>
+<a class="text-[#dee5ff]/70 hover:bg-[#1f2b49] transition-colors duration-300 px-3 py-1 rounded-lg" href="#packs">Packs</a>
+<a class="text-[#dee5ff]/70 hover:bg-[#1f2b49] transition-colors duration-300 px-3 py-1 rounded-lg" href="#features">Pourquoi nous?</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#dee5ff]/70 hover:bg-[#1f2b49] p-2 rounded-full transition-colors">notifications</button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-5 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-105">Commencer</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex flex-col items-center justify-center text-center px-4 overflow-hidden hero-gradient">
+<div class="absolute inset-0 z-0 pointer-events-none opacity-20">
+<img alt="abstract light waves" class="w-full h-full object-cover" data-alt="abstract flowing neon light waves in deep blue and violet hues with cinematic dark atmosphere and soft grain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt6c9HKriIXj8Kb8VX0u3bw2Ss7l-UrbdHBV9zc4wqhffWXvIsDmo-nvpG3BNTUawOGb67drkhR27vHJhg1kyLt0QkC8GsgXZz-2xZ7z-szeDjwzebqJIbzICYRI8YbmSs26kVJ8KAqzfIcUVG2AkJ4Dn9xHDLB3SScx3Dh7yLSJwzlldaV4DhZJyueo0gnWXg8M0fzo8fjLI3UpFz6o8Qcd7Et1pN0Kk0lI7dcHe28iVVsppn09BAFuVhFZEEgPx0E_SrScsXbA"/>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto">
+<span class="inline-block text-secondary font-label tracking-[0.3em] text-xs font-bold mb-6 uppercase">La Référence SMM Premium</span>
+<h1 class="text-5xl md:text-7xl font-extrabold text-on-surface tracking-tighter mb-8 leading-[1.1]">
+                    Concevez votre <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Empire Digital</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                    Accédez au panel SMM le plus performant du marché. Vitesse fulgurante, prix exclusifs et support d'élite pour les architectes de l'influence.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-10 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/20 transition-all duration-300 hover:scale-[1.02]">
+                        Commencer Maintenant
+                    </button>
+<a class="w-full sm:w-auto border border-outline-variant bg-surface-container-high/40 backdrop-blur-md px-10 py-4 rounded-xl font-medium text-on-surface hover:bg-surface-bright transition-all duration-300 text-center" href="#trial">
+                        Essai Gratuit
+</a>
+</div>
+</div>
+</section>
+<!-- Packs Stratégiques Section -->
+<section class="py-24 px-6 bg-surface" id="packs">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-primary font-label tracking-[0.3em] text-xs font-bold mb-4 uppercase block">Offres Tout-en-un</span>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">Packs Stratégiques</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Des solutions clé en main pour propulser votre présence sur les réseaux sociaux.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Pack 1 -->
+<div class="bg-surface-container-low rounded-3xl p-8 border border-outline-variant/20 hover:border-primary/40 transition-all flex flex-col h-full group">
+<div class="mb-8">
+<h3 class="text-xl font-bold mb-2">Pack 1 : Boost Express</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-on-surface">3 000</span>
+<span class="text-sm font-medium text-on-surface-variant">FCFA</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>1000 abonnés TikTok</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>2000 likes</span>
+</li>
+<li class="pt-4 border-t border-outline-variant/30 text-xs font-bold text-secondary uppercase tracking-wider">Bonus inclus :</li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant italic">
+<span class="material-symbols-outlined text-secondary text-sm">stars</span>
+Conseils TikTok &amp; Hashtags
+</li>
+</ul>
+<button class="w-full py-4 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all">Choisir ce pack</button>
+</div>
+<!-- Pack 3 - Popular -->
+<div class="bg-surface-container-high rounded-3xl p-8 border-2 border-primary shadow-2xl shadow-primary/20 flex flex-col h-full relative transform md:scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-primary to-secondary text-on-primary-fixed px-4 py-1 rounded-full text-xs font-black uppercase tracking-tighter shadow-lg">
+                    Le plus populaire 🔥
+</div>
+<div class="mb-8">
+<h3 class="text-xl font-bold mb-2">Pack 3 : Croissance</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-black text-on-surface">10 000</span>
+<span class="text-sm font-medium text-on-surface-variant">FCFA</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-bold">5000 abonnés</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-bold">10k likes</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-bold">10k vues</span>
+</li>
+<li class="pt-4 border-t border-outline-variant/30 text-xs font-bold text-secondary uppercase tracking-wider">Bonus inclus :</li>
+<li class="flex items-center gap-3 text-sm text-on-surface italic">
+<span class="material-symbols-outlined text-secondary text-sm">auto_awesome</span>
+Conseils TikTok &amp; Heures de publication
+</li>
+<li class="flex items-center gap-3 text-sm text-on-surface italic">
+<span class="material-symbols-outlined text-secondary text-sm">auto_awesome</span>
+Liste de Hashtags exclusive
+</li>
+</ul>
+<button class="w-full py-4 rounded-xl bg-primary text-on-primary-fixed font-black text-lg hover:scale-[1.02] transition-all">Commander Maintenant</button>
+</div>
+<!-- Pack 4 -->
+<div class="bg-surface-container-low rounded-3xl p-8 border border-outline-variant/20 hover:border-primary/40 transition-all flex flex-col h-full">
+<div class="mb-8">
+<h3 class="text-xl font-bold mb-2">Pack 4 : Influenceur</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-on-surface">20 000</span>
+<span class="text-sm font-medium text-on-surface-variant">FCFA</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>10 000 abonnés</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>20k likes</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>20k vues</span>
+</li>
+<li class="pt-4 border-t border-outline-variant/30 text-xs font-bold text-secondary uppercase tracking-wider">Bonus inclus :</li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant italic">
+<span class="material-symbols-outlined text-secondary text-sm">stars</span>
+Conseils TikTok, Heures &amp; Hashtags
+</li>
+</ul>
+<button class="w-full py-4 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all">Choisir ce pack</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Essai Gratuit Section -->
+<section class="py-24 px-6" id="trial">
+<div class="max-w-4xl mx-auto bg-gradient-to-br from-surface-container-high to-surface-container rounded-[3rem] p-12 text-center border border-secondary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-[120px]">redeem</span>
+</div>
+<div class="relative z-10">
+<span class="bg-secondary/10 text-secondary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">Offre de bienvenue</span>
+<h2 class="text-4xl font-bold mb-6 tracking-tighter">Testez notre infrastructure gratuitement</h2>
+<p class="text-on-surface-variant mb-10 text-lg">Nous sommes tellement convaincus de notre qualité que nous vous offrons vos premiers résultats. Aucun engagement, aucune carte bancaire requise.</p>
+<div class="flex flex-col items-center gap-4">
+<button class="bg-secondary text-on-secondary-fixed px-12 py-5 rounded-2xl font-black text-xl hover:scale-105 transition-all shadow-xl shadow-secondary/20 flex items-center gap-3">
+<span class="material-symbols-outlined">bolt</span>
+                        Commencer l'essai gratuit
+</button>
+<p class="text-sm text-secondary/70 font-medium">Ex: 50 followers offerts immédiatement après inscription</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="features">
+<div class="mb-16">
+<h2 class="text-3xl font-bold tracking-tight mb-4">Ingénierie de Précision</h2>
+<div class="h-1 w-20 bg-primary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-8 bg-surface-container-low rounded-3xl p-10 flex flex-col justify-between min-h-[400px] border border-transparent hover:border-primary/10 transition-all duration-500">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6">bolt</span>
+<h3 class="text-3xl font-bold mb-4">Vitesse Instantanée</h3>
+<p class="text-on-surface-variant text-lg max-w-md">Nos serveurs exclusifs traitent vos commandes en quelques millisecondes. Zéro latence, performance maximale pour vos campagnes.</p>
+</div>
+<div class="mt-8 flex gap-4">
+<div class="bg-surface-container-high px-4 py-2 rounded-full text-sm font-label text-secondary">0.02s Latence</div>
+<div class="bg-surface-container-high px-4 py-2 rounded-full text-sm font-label text-secondary">99.9% Uptime</div>
+</div>
+</div>
+<!-- Tall Card -->
+<div class="md:col-span-4 bg-surface-container-high rounded-3xl p-8 border border-transparent hover:border-secondary/10 transition-all duration-500 flex flex-col items-center text-center justify-center">
+<span class="material-symbols-outlined text-5xl text-secondary mb-6" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+<h3 class="text-2xl font-bold mb-4">Support Elite 24/7</h3>
+<p class="text-on-surface-variant">Une équipe d'experts dédiée à votre succès, prête à intervenir à tout moment du jour ou de la nuit.</p>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container-high rounded-3xl p-8 border border-transparent hover:border-primary/10 transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary mb-4">payments</span>
+<h3 class="text-xl font-bold mb-2">Prix de Gros</h3>
+<p class="text-on-surface-variant text-sm">Tarifs directs sans intermédiaires. Maximisez vos marges avec nos offres Architecte Digital.</p>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-surface-container-low rounded-3xl p-8 border border-transparent hover:border-primary/10 transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary mb-4">shield</span>
+<h3 class="text-xl font-bold mb-2">Sécurité Totale</h3>
+<p class="text-on-surface-variant text-sm">Protocoles de cryptage bancaire pour toutes vos transactions et données confidentielles.</p>
+</div>
+<!-- Small Card 3 -->
+<div class="md:col-span-4 bg-surface-container-high rounded-3xl p-8 border border-transparent hover:border-primary/10 transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary mb-4">api</span>
+<h3 class="text-xl font-bold mb-2">API Robuste</h3>
+<p class="text-on-surface-variant text-sm">Intégrez nos services directement dans vos propres outils avec notre documentation exhaustive.</p>
+</div>
+</div>
+</section>
+<!-- Popular Services Section -->
+<section class="py-24 bg-surface-container-low/50" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="text-primary font-label tracking-widest text-xs font-bold uppercase mb-4 block">Catalogue</span>
+<h2 class="text-4xl font-bold tracking-tight">Services Populaires</h2>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform">
+                        Voir tout le catalogue <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="bg-surface rounded-2xl p-1 overflow-hidden group">
+<div class="bg-surface-container-high p-8 rounded-[1.25rem] h-full transition-all duration-300 group-hover:bg-surface-bright">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-4xl text-[#1DA1F2]">stars</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold tracking-tighter uppercase">Instagram</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Followers Réels (Premium)</h3>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Profils avec photo et bio
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Démarrage instantané
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Garantie 30 jours
+                                </div>
+</div>
+<div class="flex items-baseline gap-2 pt-6 border-t border-outline-variant/30">
+<span class="text-2xl font-bold text-primary">1.250 FCFA</span>
+<span class="text-xs text-on-surface-variant">/1k</span>
+</div>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface rounded-2xl p-1 overflow-hidden group">
+<div class="bg-surface-container-high p-8 rounded-[1.25rem] h-full transition-all duration-300 group-hover:bg-surface-bright border-2 border-primary/20">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-4xl text-primary">rocket_launch</span>
+<span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-bold tracking-tighter uppercase">TikTok</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Vues For You Page</h3>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Boost d'algorithme
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Vitesse progressive
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Haut taux de rétention
+                                </div>
+</div>
+<div class="flex items-baseline gap-2 pt-6 border-t border-outline-variant/30">
+<span class="text-2xl font-bold text-primary">850 FCFA</span>
+<span class="text-xs text-on-surface-variant">/1k</span>
+</div>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface rounded-2xl p-1 overflow-hidden group">
+<div class="bg-surface-container-high p-8 rounded-[1.25rem] h-full transition-all duration-300 group-hover:bg-surface-bright">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-4xl text-[#FF0000]">play_circle</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold tracking-tighter uppercase">YouTube</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Heures de Visionnage</h3>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Éligible monétisation
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Sources sécurisées
+                                </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+                                    Stabilité garantie
+                                </div>
+</div>
+<div class="flex items-baseline gap-2 pt-6 border-t border-outline-variant/30">
+<span class="text-2xl font-bold text-primary">9.500 FCFA</span>
+<span class="text-xs text-on-surface-variant">/1k</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 px-6 max-w-7xl mx-auto overflow-hidden" id="testimonials">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4 tracking-tighter">La Voix des Architectes</h2>
+<p class="text-on-surface-variant">Ils font confiance à notre infrastructure pour bâtir leur influence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-high p-10 rounded-3xl relative">
+<span class="material-symbols-outlined text-primary/20 text-7xl absolute top-6 right-6 select-none">format_quote</span>
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-10 leading-relaxed font-light">"Enfin un panel qui comprend les besoins des agences. La rapidité d'exécution est bluffante, tout comme la qualité des comptes."</p>
+<div class="flex items-center gap-4">
+<img alt="Marc D." class="w-12 h-12 rounded-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="portrait of a professional man in black turtleneck against dark minimalist background dramatic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyOZb0rNU3Y99k1KoTGmH18CLPPDq9GmlME9MMBAc1BFfV8vgwHbJyeykiG6AlUn-L2j7zPh880hqWJ7o8JjOFzvSmK63yKk_LaMVcCKccbiO9HFUR9MNzeedX4ccMM5R0pw_YFuzhzTl208jEi50vEl062G3aE46zJwje7aQBtU_7kJKShltNt0H5K45L-lH4XUgcXnZwR6PLeLlXcFW9KargW26kOJJRfG6SHEoPfQDg0qbq3-PiqNG277TP3QdEAt8f_Q5dqA"/>
+<div>
+<p class="font-bold text-sm">Marc D.</p>
+<p class="text-xs text-on-surface-variant">Directeur Agence Digital</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-low p-10 rounded-3xl relative border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary/20 text-7xl absolute top-6 right-6 select-none">format_quote</span>
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-10 leading-relaxed font-light">"Le support client est d'un professionnalisme rare. Architecte Digital est devenu mon outil numéro un pour mes clients influenceurs."</p>
+<div class="flex items-center gap-4">
+<img alt="Sarah L." class="w-12 h-12 rounded-full object-cover grayscale" data-alt="young professional woman smiling in sleek office setting soft natural lighting sophisticated style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdQ7zDv14bi7z_-gTj9Xc8JegUxsOFZLWP-bq8y-oUkGG909UbzfnZv7rWbBmQVX-4LrLZpQGrpCa4sy6gFyY7-2GQfr_Jn8O1P_tx6Q5iaERTzcc8K4Ghtwe3-26slEPWiU7x6R33TLi-pl7pAoipP8JSQapt07UWyKXy3QKMi5vp1Zdfv6YUsEbi21dcRKnx2SQSqpxe1M8tfVVypHWBLT_KxWgOMf9g2gNh1__M-gMPYJ-G5MmoUrgPB5CDfuPjwtfbZRJRCA"/>
+<div>
+<p class="font-bold text-sm">Sarah L.</p>
+<p class="text-xs text-on-surface-variant">Social Media Manager</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-high p-10 rounded-3xl relative">
+<span class="material-symbols-outlined text-primary/20 text-7xl absolute top-6 right-6 select-none">format_quote</span>
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-10 leading-relaxed font-light">"Tarifs imbattables en FCFA. La plateforme est intuitive et les services API sont faciles à intégrer. Une pépite."</p>
+<div class="flex items-center gap-4">
+<img alt="Koffi A." class="w-12 h-12 rounded-full object-cover grayscale" data-alt="african man in stylish business attire portrait high end editorial style soft shadow play" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNyE3miXKOYp9EqvZm_pvmX1l5GrecpHTuCVfkfkI8K8KnzxOe7JdtKRFgB4NclwgYsFQ7bO3LXaVslAVei2kZQO2wb2y0ORLAVLaz2doEb-q8fadtsEVgQjCdgsiRml-Wz7k4Ey1wBP7poAJQAmP3go55OiTEf2ckZfm6UaXPs-INrQCR6Mm3FHyQk8tiIuAGrGuLIfr5BvhXQCbwrNqpqvR6Beu8GYMGQ7_YTBmrGYZ0xIC4VCq8tuoUXzeQ1YZ6n5Eoas-kpQ"/>
+<div>
+<p class="font-bold text-sm">Koffi A.</p>
+<p class="text-xs text-on-surface-variant">Entrepreneur E-commerce</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 px-6">
+<div class="max-w-5xl mx-auto bg-gradient-to-br from-surface-container-high to-surface-container rounded-[2.5rem] p-12 text-center border border-primary/10 overflow-hidden relative">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<h2 class="text-4xl md:text-5xl font-bold mb-8 tracking-tighter">Prêt à transformer votre présence?</h2>
+<p class="text-on-surface-variant mb-12 max-w-xl mx-auto">Rejoignez des milliers d'utilisateurs qui ont déjà fait le choix de l'excellence digitale.</p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary-fixed px-12 py-5 rounded-2xl font-black text-xl hover:scale-105 transition-all shadow-2xl shadow-primary/30">
+                    S'inscrire Maintenant
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/10 py-16 px-6">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<span class="text-2xl font-black text-[#dee5ff] tracking-tighter block mb-6">Architecte Digital</span>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                    L'infrastructure SMM la plus avancée du marché francophone. Qualité, Vitesse, Excellence.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">send</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest text-on-surface">Plateforme</h4>
+<ul class="space-y-4 text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Tableau de bord</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Services</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Commandes</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Documentation API</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest text-on-surface">Support</h4>
+<ul class="space-y-4 text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Tickets d'aide</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Base de connaissances</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Conditions d'utilisation</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Politique de confidentialité</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest text-on-surface">Paiements</h4>
+<div class="grid grid-cols-3 gap-2">
+<div class="bg-surface-container-high p-2 rounded-lg flex items-center justify-center">
+<img alt="Visa" class="h-4 object-contain grayscale hover:grayscale-0 transition-all" data-alt="Visa payment network logo symbol minimalist dark design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX_oQKjYiBlcnt-DC3RTIADyJogDzBR4n6wBQeANL-YSKDlJ0JxKFEKFELk7htU64Mymhucbz69sHrUooiieAmzUJaQlZkFep3rbxxUUNT9u8i0HuGBgFNmvQXTV19qqiGbCFFHuOr_xg12ELpSdabUmABfOQs6NuaFmb_yt5orvwYO2OisI1btkUzdABecjw-W2RVPXt8rGmrX2vnGD_xXdUx8QLqp7zJMEpOncuR86EPpgmFeqOFH9Ftlvg2MP1wm7wjSSVOkg"/>
+</div>
+<div class="bg-surface-container-high p-2 rounded-lg flex items-center justify-center">
+<img alt="Mastercard" class="h-4 object-contain grayscale hover:grayscale-0 transition-all" data-alt="Mastercard payment network logo symbol minimalist dark design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuPCxUvu4BleMG71hdiVCQWMeL3phXV-MyBNWkfKU0R0If59iCCyLULAV-3yPYqp5smPOVi_JCS6C7N02I16K5Hxhu3g3rCaB__Pu2jXaV4OeSDjbmuUYaw95zy8AstjygGPAP65QLNvIxP93Qmpw3vsO1r6ZRzmksnDKwJ172V1bGWI9vuEbn65ps1wuF7zv_GuXqZ8uB-uf8NftYYtkawQ91_EO4v7eaIupOxY6i3kU4Hxrq3iyXfh9hk0bVKW_ey9UkVVx1JQ"/>
+</div>
+<div class="bg-surface-container-high p-2 rounded-lg flex items-center justify-center">
+<img alt="Bitcoin" class="h-4 object-contain grayscale hover:grayscale-0 transition-all" data-alt="Bitcoin cryptocurrency logo symbol minimalist dark design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-QQx8Grdb29-4Uy82FaK25FYg_aACQGvYwGheQ2NUelKLnFAysgcwkeGjL28wBggDwTGEb2JKO-W6QJWwevI78BMywK0xow_TPpuFculc3f78y-RXudMpCBxXycAXwhQWL4CBTnr69dx4-jfbDPgBc8cHNq72RIpRt4ZMish-gldP9lMB9OPPKhfKM5AXatcQObsQXL1bWau3o47FwcEhRGiAbclMjPQxGmS84_L44jeR0YqPvOn5_o3kX5mWj9nqO9BOakzo4Q"/>
+</div>
+</div>
+<p class="text-[10px] text-on-surface-variant mt-6 leading-tight">Acceptant Mobile Money (Orange, MTN, Wave), Crypto &amp; Cartes Bancaires.</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs text-on-surface-variant">© 2024 Architecte Digital. Tous droits réservés.</p>
+<div class="flex gap-8 text-xs text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Mention Légales</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</footer>
+</body></html>

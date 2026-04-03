@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060e20;
+  --foreground: #dee5ff;
+  --primary: #b6a0ff;
+  --secondary: #00e3fd;
+  --tertiary: #ff97b8;
+  --outline: #6d758c;
+  --surface-low: #091328;
+  --surface-high: #141f38;
+  --on-surface-variant: #a3aac4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  --color-outline: var(--outline);
+  --color-surface-low: var(--surface-low);
+  --color-surface-high: var(--surface-high);
+  --font-manrope: var(--font-manrope);
+  --font-inter: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-manrope), sans-serif;
+}
